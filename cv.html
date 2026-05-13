@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>CV - Mohammed Amine Bakali</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 850px;
+            margin: 30px auto;
+            padding: 0 30px;
+            color: #333;
+            line-height: 1.5;
+        }
+
+        /* HEADER */
+        .header {
+            display: flex;
+            align-items: center;
+            gap: 25px;
+            margin-bottom: 20px;
+        }
+
+        .header .photo {
+            width: 150px;
+            height: 150px;
+            margin: 0px;
+            border-radius:50%;
+            object-fit: cover;
+            border: 3px solid #ddd;
+            flex-shrink: 0;
+        }
+
+        .header .info {
+            flex: 1;
+            text-align: center;
+        }
+
+        .header h1 {
+            margin: 0;
+            font-size: 28px;
+            letter-spacing: 1px;
+            color: #222;
+        }
+
+        .header .subtitle {
+            margin: 5px 0;
+            font-size: 16px;
+            font-weight: normal;
+            color: #555;
+        }
+
+        .header .contact-info {
+            text-align: center;
+            margin: 10px 0 0 0;
+            font-size: 14px;
+            color: #555;
+        }
+
+        .divider {
+            height: 2px;
+            background: #222;
+            margin: 15px 0;
+        }
+
+        /* SECTIONS */
+        .section {
+            margin-bottom: 25px;
+        }
+
+        .section-title {
+            font-size: 15px;
+            font-weight: bold;
+            text-transform: uppercase;
+            border-bottom: 2px solid #222;
+            padding-bottom: 4px;
+            margin-bottom: 12px;
+            color: #222;
+        }
+
+        /* PROFILE */
+        .profile-text {
+            font-size: 14px;
+            line-height: 1.6;
+            color: #444;
+        }
+
+        /* GRID */
+        .grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+        }
+
+        /* JOB / EDUCATION */
+        .job {
+            margin-bottom: 15px;
+        }
+
+        .job-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            margin-bottom: 3px;
+        }
+
+        .job-title {
+            font-weight: bold;
+            font-size: 14px;
+            color: #222;
+        }
+
+        .job-date {
+            font-size: 13px;
+            color: #666;
+            white-space: nowrap;
+        }
+
+        .job-place {
+            font-size: 13px;
+            color: #555;
+            margin-top: 2px;
+        }
+
+        ul {
+            margin: 6px 0 8px 20px;
+            padding: 0;
+            font-size: 13px;
+            color: #444;
+        }
+
+        ul li {
+            margin-bottom: 3px;
+        }
+
+        /* LANGUAGES */
+        .langues-grid {
+            display: grid;
+            grid-template-columns: max-content 1fr;
+            gap: 4px 20px;
+            font-size: 14px;
+        }
+
+        .langues-grid strong {
+            color: #222;
+        }
+
+        /* SKILLS */
+        .skills {
+            font-size: 13px;
+        }
+
+        .skill-category {
+            margin-bottom: 8px;
+        }
+
+        .skill-label {
+            font-weight: bold;
+            color: #444;
+            font-size: 13px;
+        }
+
+        .skill-tags {
+            display: inline;
+        }
+
+        .skill-tags span {
+            display: inline-block;
+            background: #eee;
+            padding: 3px 9px;
+            margin: 2px 3px 2px 0;
+            border-radius: 4px;
+            font-size: 12px;
+            color: #333;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="header">
+        <img class="photo" src="IMG-20250608-WA0009.jpg">
+        <div class="info">
+            <h1>Mohammed Amine Bakali</h1>
+            <div class="subtitle">
+                Développeur Backend Java | APIs sécurisées & architectures Spring
+            </div>
+            <div class="contact">
+                github.com/bakali1 &bull; 0648398904 • bakalimohammed43@gmail.com
+            </div>
+        </div>
+    </div>
+
+    <div class="divider"></div>
+
+    <!-- PROFILE -->
+    <div class="section">
+        <div class="section-title">Profil</div>
+        <p>
+            Étudiant en Génie Informatique spécialisé en développement backend Java.
+            Conception d’APIs REST sécurisées avec Spring Boot, Spring Security et JWT.
+            Expérience sur des projets concrets incluant gestion de stocks, audit agricole
+            et architectures réactives.
+            À l’aise avec Docker, PostgreSQL et les bonnes pratiques (clean architecture,
+            mapping DTO/Entity, audit trail).
+        </p>
+    </div>
+
+    <div class="grid">
+
+        <!-- LEFT -->
+        <div>
+
+            <div class="section">
+                <div class="section-title">Compétences</div>
+
+                <b>Backend :</b><br>
+                <div class="skill-tags">
+                    <span>Java 21</span>
+                    <span>Spring Boot</span>
+                    <span>Spring Security</span>
+                    <span>Spring Data JPA</span>
+                    <span>WebFlux</span>
+                    <span>MapStruct</span>
+                </div>
+                <br>
+                <b>Frontend :</b><br>
+                <div class="skill-tags">
+                    <span>Angular</span>
+                    <span>Vue.js</span>
+                    <span>TypeScript</span>
+                    <span>JavaScript</span>
+                </div>
+                <br>
+                <b>Bases de données :</b><br>
+                <div class="skill-tags">
+                    <span>PostgreSQL</span>
+                    <span>MySQL</span>
+                </div>
+                <br>
+                <b>Outils :</b><br>
+                <div class="skill-tags">
+                    <span>Docker</span>
+                    <span>Git/GitHub</span>
+                    <span>REST API</span>
+                    <span>JWT</span>
+                    <span>Swagger/OpenAPI</span>
+                    <span>Linux</span>
+                </div>
+
+            </div>
+
+            <div class="section">
+                <div class="section-title">Langues</div>
+                <p>
+                    Arabe (natif)<br>
+                    Français (intermédiaire)<br>
+                    Anglais (technique)
+                </p>
+            </div>
+
+        </div>
+
+        <!-- RIGHT -->
+        <div>
+
+            <div class="section">
+                <div class="section-title">Formation</div>
+
+                <div class="job">
+                    <div class="job-header">
+                        <div class="job-title">
+                            Diplôme universitaire de technologie — Génie Informatique
+                        </div>
+                        <div class="job-date">2024 — Présent</div>
+                    </div>
+        
+                </div>
+            </div>
+
+            <div class="section">
+                <div class="section-title">Projets</div>
+
+                <div class="job">
+                    <div class="job-title">
+                        M-Stock — Gestion de Stocks Hospitaliers
+                    </div>
+                    <ul>
+                        <li>Conception d’un système complet avec traçabilité des lots et alertes d’expiration</li>
+                        <li>Gestion des niveaux critiques (PAR) et historique d’audit complet</li>
+                        <li>Spring Boot, PostgreSQL, Docker Compose, MapStruct</li>
+                    </ul>
+                </div>
+
+                <div class="job">
+                    <div class="job-title">
+                        AgroAudit — Plateforme d’Audit Agricole
+                    </div>
+                    <ul>
+                        <li>Développement d’une API REST sécurisée avec JWT et Spring Security</li>
+                        <li>Gestion des audits et reporting avec MySQL</li>
+                        <li>Documentation Swagger et déploiement Docker</li>
+                    </ul>
+                </div>
+
+                <div class="job">
+                    <div class="job-title">
+                        MacroTrack API
+                    </div>
+                    <ul>
+                        <li>Architecture réactive avec Spring WebFlux</li>
+                        <li>Mise en cache avec Caffeine pour optimisation des performances</li>
+                        <li>PostgreSQL et conteneurisation Docker</li>
+                    </ul>
+                </div>
+
+            </div>
+
+        </div>
+
+</body>
+
+</html>
