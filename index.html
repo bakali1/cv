@@ -137,6 +137,35 @@
             transform: translateY(-2px);
             box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
         }
+        .demo-credentials {
+            margin-top: 14px;
+            padding: 10px 14px;
+            background: rgba(108, 99, 255, 0.04);
+            border: 1px solid rgba(108, 99, 255, 0.12);
+            border-radius: 8px;
+            font-size: 13px;
+            color: var(--text-secondary);
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .creds-label {
+            font-weight: 500;
+            color: #B0B0C0;
+            font-size: 12px;
+        }
+
+        .demo-credentials code {
+            background: rgba(108, 99, 255, 0.1);
+            color: #D0D0E0;
+            padding: 3px 8px;
+            border-radius: 5px;
+            font-family: 'SF Mono', 'Fira Code', 'Consolas', monospace;
+            font-size: 12px;
+            font-weight: 500;
+        }
 
         .project-name {
             font-size: 18px;
@@ -326,8 +355,8 @@
                 <p class="project-label">Featured Project</p>
                 <div class="project-card">
                     <div class="project-name">
-                        <img src="public/medicine.ico" alt="M‑Stock icon"> M‑Stock — Hospital Inventory Management
-                    </div>                    
+                        <img src="medicine.ico" alt="M‑Stock icon"> M‑Stock — Hospital Inventory Management
+                    </div>
                     <div class="project-desc">
                         A complete system with batch traceability, expiration alerts, critical level management (PAR), and full audit history. Built with Spring Boot, PostgreSQL, Docker Compose, and MapStruct.
                     </div>
@@ -352,6 +381,10 @@
                             </svg>
                             API Repo
                         </a>
+                    </div>
+                    <div class="demo-credentials">
+                        <span class="creds-label">🔑 Demo login:</span>
+                        <code>admin@gmail.com</code> / <code>admin</code>
                     </div>
                 </div>
             </div>
