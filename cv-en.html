@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CV - Mohammed Amine Bakali</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 850px;
+            margin: 30px auto;
+            padding: 0 30px;
+            color: #333;
+            line-height: 1.5;
+        }
+
+        /* HEADER */
+        .header {
+            display: flex;
+            align-items: center;
+            gap: 25px;
+            margin-bottom: 20px;
+        }
+
+        .header .photo {
+            width: 150px;
+            height: 150px;
+            margin: 0px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 3px solid #ddd;
+            flex-shrink: 0;
+        }
+
+        .header .info {
+            flex: 1;
+            text-align: center;
+        }
+
+        .header h1 {
+            margin: 0;
+            font-size: 28px;
+            letter-spacing: 1px;
+            color: #222;
+        }
+
+        .header .subtitle {
+            margin: 5px 0;
+            font-size: 16px;
+            font-weight: normal;
+            color: #555;
+        }
+
+        .header .contact-info {
+            text-align: center;
+            margin: 10px 0 0 0;
+            font-size: 14px;
+            color: #555;
+        }
+
+        .contact {
+            font-size: 14px;
+            color: #555;
+        }
+
+        .contact a {
+            color: #333;
+            text-decoration: none;
+            transition: color 0.2s ease, text-decoration 0.2s ease;
+        }
+
+        .contact a:hover {
+            color: #6e5494;
+            text-decoration: underline;
+        }
+
+        .contact .separator {
+            color: #999;
+            margin: 0 8px;
+        }
+
+        .divider {
+            height: 2px;
+            background: #222;
+            margin: 15px 0;
+        }
+
+        /* SECTIONS */
+        .section {
+            margin-bottom: 25px;
+        }
+
+        .section-title {
+            font-size: 15px;
+            font-weight: bold;
+            text-transform: uppercase;
+            border-bottom: 2px solid #222;
+            padding-bottom: 4px;
+            margin-bottom: 12px;
+            color: #222;
+        }
+
+        /* PROFILE */
+        .profile-text {
+            font-size: 14px;
+            line-height: 1.6;
+            color: #444;
+        }
+
+        /* GRID */
+        .grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+        }
+
+        /* JOB / EDUCATION */
+        .job {
+            margin-bottom: 15px;
+        }
+
+        .job-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            margin-bottom: 3px;
+        }
+
+        .job-title {
+            font-weight: bold;
+            font-size: 14px;
+            color: #222;
+        }
+
+        .job-date {
+            font-size: 13px;
+            color: #666;
+            white-space: nowrap;
+        }
+
+        .job-place {
+            font-size: 13px;
+            color: #555;
+            margin-top: 2px;
+        }
+
+        ul {
+            margin: 6px 0 8px 20px;
+            padding: 0;
+            font-size: 13px;
+            color: #444;
+        }
+
+        ul li {
+            margin-bottom: 3px;
+        }
+
+        /* LANGUAGES */
+        .langues-grid {
+            display: grid;
+            grid-template-columns: max-content 1fr;
+            gap: 4px 20px;
+            font-size: 14px;
+        }
+
+        .langues-grid strong {
+            color: #222;
+        }
+
+        /* SKILLS */
+        .skills {
+            font-size: 13px;
+        }
+
+        .skill-category {
+            margin-bottom: 8px;
+        }
+
+        .skill-label {
+            font-weight: bold;
+            color: #444;
+            font-size: 13px;
+        }
+
+        .skill-tags {
+            display: inline;
+        }
+
+        .skill-tags span {
+            display: inline-block;
+            background: #eee;
+            padding: 3px 9px;
+            margin: 2px 3px 2px 0;
+            border-radius: 4px;
+            font-size: 12px;
+            color: #333;
+        }
+
+        .github-link {
+            color: #333;
+            text-decoration: none;
+            transition: color 0.2s ease;
+        }
+
+        .github-link:hover {
+            color: #6e5494;
+            text-decoration: underline;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="header">
+        <img class="photo" src="IMG-20250608-WA0009.jpg">
+        <div class="info">
+            <h1>Mohammed Amine Bakali</h1>
+            <div class="subtitle">
+                Java Backend Developer | Secure APIs & Spring Architectures
+            </div>
+            <div class="contact">
+                <a href="https://github.com/bakali1" target="_blank">
+                    <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" style="vertical-align: middle; margin-right: 4px;">
+                        <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/>
+                    </svg>
+                    github.com/bakali1
+                </a>
+                <span class="separator">&bull;</span>
+                <a href="tel:+212648398904">0648398904</a>
+                <span class="separator">&bull;</span>
+                <a href="mailto:bakalimohammed43@gmail.com">bakalimohammed43@gmail.com</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="divider"></div>
+
+    <!-- PROFILE -->
+    <div class="section">
+        <div class="section-title">Profile</div>
+        <p>
+            Graduate with a DUT in Computer Engineering (2-year degree), specialized in Java backend development.
+            Design of secure REST APIs with Spring Boot, Spring Security, and JWT.
+            Experience on concrete projects including hospital inventory management, agricultural audit,
+            and reactive architectures.
+            Proficient with Docker, PostgreSQL, and best practices (clean architecture,
+            DTO/Entity mapping, audit trail).
+        </p>
+    </div>
+
+    <div class="grid">
+
+        <!-- LEFT -->
+        <div>
+
+            <div class="section">
+                <div class="section-title">Skills</div>
+
+                <b>Backend:</b><br>
+                <div class="skill-tags">
+                    <span>Java 21</span>
+                    <span>Spring Boot</span>
+                    <span>Spring Security</span>
+                    <span>Spring Data JPA</span>
+                    <span>WebFlux</span>
+                    <span>MapStruct</span>
+                </div>
+                <br>
+                <b>Frontend:</b><br>
+                <div class="skill-tags">
+                    <span>Angular</span>
+                    <span>Vue.js</span>
+                    <span>TypeScript</span>
+                    <span>JavaScript</span>
+                </div>
+                <br>
+                <b>Databases:</b><br>
+                <div class="skill-tags">
+                    <span>PostgreSQL</span>
+                    <span>MySQL</span>
+                </div>
+                <br>
+                <b>Tools:</b><br>
+                <div class="skill-tags">
+                    <span>Docker</span>
+                    <span>Git/GitHub</span>
+                    <span>REST API</span>
+                    <span>JWT</span>
+                    <span>Swagger/OpenAPI</span>
+                    <span>Linux</span>
+                </div>
+
+            </div>
+
+            <div class="section">
+                <div class="section-title">Languages</div>
+                <p>
+                    Arabic (Native)<br>
+                    French (Intermediate)<br>
+                    English (Technical)
+                </p>
+            </div>
+
+        </div>
+
+        <!-- RIGHT -->
+        <div>
+
+            <div class="section">
+                <div class="section-title">Education</div>
+
+                <div class="job">
+                    <div class="job-header">
+                        <div class="job-title">
+                            DUT — Computer Engineering (2-year degree)
+                        </div>
+                        <div class="job-date">2024 — 2026</div>
+                    </div>
+                    <div class="job-place">ESTM — Higher School of Technology of Meknes</div>
+                </div>
+            </div>
+
+            <div class="section">
+                <div class="section-title">Projects</div>
+
+                <div class="job">
+                    <div class="job-title">
+                        M-Stock — Hospital Inventory Management
+                    </div>
+                    <ul>
+                        <li>Design of a complete system with batch traceability and expiration alerts</li>
+                        <li>Critical level management (PAR) and full audit history</li>
+                        <li>Spring Boot, PostgreSQL, Docker Compose, MapStruct</li>
+                    </ul>
+                </div>
+
+                <div class="job">
+                    <div class="job-title">
+                        AgroAudit — Agricultural Audit Platform
+                    </div>
+                    <ul>
+                        <li>Development of a secure REST API with JWT and Spring Security</li>
+                        <li>Audit management and reporting with MySQL</li>
+                        <li>Swagger documentation and Docker deployment</li>
+                    </ul>
+                </div>
+
+
+            </div>
+
+        </div>
+    </div>
+
+</body>
+
+</html>
