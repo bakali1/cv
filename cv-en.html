@@ -143,6 +143,27 @@
             margin-top: 2px;
         }
 
+        /* Unified neutral style for all host organizations */
+        .internship-company,
+        .internship-hospital {
+            font-size: 14px;
+            font-weight: bold;
+            color: #1a1a1a;
+            margin-top: 4px;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        /* Common prefix for any host organization (English) */
+        .internship-company::before,
+        .internship-hospital::before {
+            content: "Organization: ";
+            font-size: 14px;
+            font-weight: normal;
+            color: #444;
+        }
+
         ul {
             margin: 6px 0 8px 20px;
             padding: 0;
@@ -154,33 +175,7 @@
             margin-bottom: 3px;
         }
 
-        /* LANGUAGES */
-        .langues-grid {
-            display: grid;
-            grid-template-columns: max-content 1fr;
-            gap: 4px 20px;
-            font-size: 14px;
-        }
-
-        .langues-grid strong {
-            color: #222;
-        }
-
         /* SKILLS */
-        .skills {
-            font-size: 13px;
-        }
-
-        .skill-category {
-            margin-bottom: 8px;
-        }
-
-        .skill-label {
-            font-weight: bold;
-            color: #444;
-            font-size: 13px;
-        }
-
         .skill-tags {
             display: inline;
         }
@@ -193,17 +188,6 @@
             border-radius: 4px;
             font-size: 12px;
             color: #333;
-        }
-
-        .github-link {
-            color: #333;
-            text-decoration: none;
-            transition: color 0.2s ease;
-        }
-
-        .github-link:hover {
-            color: #6e5494;
-            text-decoration: underline;
         }
     </style>
 </head>
@@ -225,7 +209,7 @@
                     github.com/bakali1
                 </a>
                 <span class="separator">&bull;</span>
-                <a href="tel:+212648398904">0648398904</a>
+                0648398904
                 <span class="separator">&bull;</span>
                 <a href="mailto:bakalimohammed43@gmail.com">bakalimohammed43@gmail.com</a>
             </div>
@@ -238,11 +222,11 @@
     <div class="section">
         <div class="section-title">Profile</div>
         <p>
-            Graduate with a DUT in Computer Engineering (2-year degree), specialized in Java backend development.
-            Design of secure REST APIs with Spring Boot, Spring Security, and JWT.
-            Experience on concrete projects including hospital inventory management, agricultural audit,
+            Graduate with a DUT in Computer Engineering (BAC+2), specialized in Java backend development.
+            Design of secure REST APIs using Spring Boot, Spring Security, and JWT.
+            Experience on concrete projects including inventory management, agricultural audit,
             and reactive architectures.
-            Proficient with Docker, PostgreSQL, and best practices (clean architecture,
+            Comfortable with Docker, PostgreSQL, and best practices (clean architecture,
             DTO/Entity mapping, audit trail).
         </p>
     </div>
@@ -294,9 +278,9 @@
             <div class="section">
                 <div class="section-title">Languages</div>
                 <p>
-                    Arabic (Native)<br>
-                    French (Intermediate)<br>
-                    English (Technical)
+                    Arabic (native)<br>
+                    French (intermediate)<br>
+                    English (technical)
                 </p>
             </div>
 
@@ -311,27 +295,48 @@
                 <div class="job">
                     <div class="job-header">
                         <div class="job-title">
-                            DUT — Computer Engineering (2-year degree)
+                            DUT — Computer Engineering (BAC+2)
                         </div>
                         <div class="job-date">2024 — 2026</div>
                     </div>
                     <div class="job-place">ESTM — Higher School of Technology of Meknes</div>
                 </div>
+
+                <!-- Internship 1: 6solution -->
+                <div class="job">
+                    <div class="job-header">
+                        <div class="job-title">
+                            Internship — School Library Management Website
+                        </div>
+                        <div class="job-date">July 2025(1 month)</div>
+                    </div>
+                    <div class="internship-company">6solution</div>
+                    <ul>
+                        <li>Design and development of a web platform for book lending to students</li>
+                        <li>Management of loans, returns, and an online accessible catalog</li>
+                        <li>Simple, responsive interface suitable for a school environment</li>
+                    </ul>
+                </div>
+
+                <!-- Internship 2: Moulay Ismail Military Hospital -->
+                <div class="job">
+                    <div class="job-header">
+                        <div class="job-title">
+                            Internship — Development of M‑Stock
+                        </div>
+                        <div class="job-date">April – June 2026 (2 months)</div>
+                    </div>
+                    <div class="internship-hospital">Moulay Ismail Military Hospital</div>
+                    <ul>
+                        <li>Requirements analysis and design of a pharmaceutical inventory management solution</li>
+                        <li>Implementation of a batch traceability and expiration alert system</li>
+                        <li>Use of Spring Boot, PostgreSQL, Docker Compose, and MapStruct</li>
+                    </ul>
+                </div>
             </div>
 
             <div class="section">
-                <div class="section-title">Projects</div>
-
-                <div class="job">
-                    <div class="job-title">
-                        M-Stock — Hospital Inventory Management
-                    </div>
-                    <ul>
-                        <li>Design of a complete system with batch traceability and expiration alerts</li>
-                        <li>Critical level management (PAR) and full audit history</li>
-                        <li>Spring Boot, PostgreSQL, Docker Compose, MapStruct</li>
-                    </ul>
-                </div>
+                <div class="section-title">Personal Projects</div>
 
                 <div class="job">
                     <div class="job-title">
@@ -343,13 +348,10 @@
                         <li>Swagger documentation and Docker deployment</li>
                     </ul>
                 </div>
-
-
             </div>
 
         </div>
     </div>
 
 </body>
-
 </html>
